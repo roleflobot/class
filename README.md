@@ -1,3 +1,5 @@
+<img src="Iowa-State-University-Logo-700x394.png" alt="Iowa State University" width="220">
+
 # Jeongho Park
 
 **Incoming Ph.D. Student, Applied Linguistics and Technology · Iowa State University**
