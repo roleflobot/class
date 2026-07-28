@@ -2,7 +2,7 @@
 
 **Incoming Ph.D. Student, Applied Linguistics and Technology · Iowa State University**
 
-jhpark@iastate.edu | +82-10-7728-2698
+jhpark@iastate.edu | +82-10-7728-26**
 
 ---
 
